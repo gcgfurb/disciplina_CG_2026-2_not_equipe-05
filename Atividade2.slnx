@@ -1,0 +1,10 @@
+<Solution>
+  <Project Path="CG_Biblioteca/CG_Biblioteca.csproj" />
+  <Folder Name="/Unidade2/">
+    <Project Path="Unidade2/CG_N2_1/CG_N2_1.csproj" />
+    <Project Path="Unidade2/CG_N2_2/CG_N2_2.csproj" />
+    <Project Path="Unidade2/CG_N2_3/CG_N2_3.csproj" />
+    <Project Path="Unidade2/CG_N2_4/CG_N2_4.csproj" />
+    <Project Path="Unidade2/CG_N2_5/CG_N2_5.csproj" />
+  </Folder>
+</Solution>

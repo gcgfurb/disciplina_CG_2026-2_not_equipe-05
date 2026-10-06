@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>gcgcg</RootNamespace>
+    <AssemblyName>CG_N2_3</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <DefineConstants>CG_OpenGL;CG_Gizmo;CG_DEBUG;CG_BBox</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="Shaders/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <PackageReference Include="OpenTK" Version="4.9.4" />
+    <PackageReference Include="StbImageSharp" Version="2.30.15" />
+    <ProjectReference Include="../../CG_Biblioteca/CG_Biblioteca.csproj" />
+  </ItemGroup>
+</Project>
