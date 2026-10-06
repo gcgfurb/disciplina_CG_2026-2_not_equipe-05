@@ -31,11 +31,6 @@ Para compilar todos os projetos de uma vez:
 ```powershell
 dotnet build Atividade2.slnx
 ```
-
-## Como abrir no VS Code
-
-Abra o arquivo `CG_N2_1.code-workspace`, por exemplo, na pasta `Unidade2/CG_N2_1`. Cada exercício tem seu próprio workspace e configurações de compilação e depuração. Com a extensão C# instalada, use F5, ou execute o comando `dotnet run` no terminal. Os workspaces incluem a biblioteca na posição correta.
-
 ## Exercícios e controles
 
 | Projeto | Implementação | Teclas |
