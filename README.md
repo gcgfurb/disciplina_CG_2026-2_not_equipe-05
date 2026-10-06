@@ -1,6 +1,6 @@
 # Computação Gráfica — Atividade 2 completa
 
-**Aluno:** Enzo Gabriel da Rocha  
+**Alunos:** Enzo Gabriel da Rocha, Guilherme Maba, Nicholas Nigro, João Arthur  
 **Disciplina:** Computação Gráfica — FURB, 2026/2, noturno  
 **Professor:** Dalton Solano dos Reis
 
