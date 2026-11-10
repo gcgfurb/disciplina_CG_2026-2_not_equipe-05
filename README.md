@@ -1,5 +1,7 @@
 # Computação Gráfica — Atividade 2 completa
 
+> **Atividade 3 (Editor Vetorial 2D):** veja [`Unidade3/README.md`](Unidade3/README.md).
+
 **Alunos:** Enzo Gabriel da Rocha, Guilherme Maba, Nicholas Nigro, João Arthur  
 **Disciplina:** Computação Gráfica — FURB, 2026/2, noturno  
 **Professor:** Dalton Solano dos Reis

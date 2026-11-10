@@ -1,0 +1,12 @@
+@startuml include
+title CG_N3 - Editor Vetorial 2D (diagrama de classes)
+hide empty members
+' smetana: layout embutido no PlantUML, dispensa instalar o Graphviz
+!pragma layout smetana
+!include ./Program.puml
+!include ./Mundo.puml
+!include ./Poligono.puml
+!include ./Ponto.puml
+!include ./Objeto.puml
+!include ./Biblioteca.puml
+@enduml

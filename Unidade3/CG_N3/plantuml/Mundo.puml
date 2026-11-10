@@ -1,0 +1,37 @@
+@startuml Mundo
+class Mundo {
+    - {static} mundo : Objeto
+    - rotuloAtual : char = '?'
+    - grafoLista : Dictionary<char, Objeto>
+    - objetoSelecionado : Objeto
+    - objetoNovo : Poligono
+    - matrizGrafo : Transformacao4D
+    - auxiliar : Objeto
+    - marcadorVertice : Ponto
+    - teclasSeguradas : Dictionary<Keys, double>
+    - _shaderBranca, _shaderVermelha, _shaderVerde, _shaderAzul : Shader
+    - _shaderCiano, _shaderMagenta, _shaderAmarela : Shader
+    + Mundo(gameWindowSettings:GameWindowSettings, nativeWindowSettings:NativeWindowSettings)
+    # <<override>> OnLoad() : void
+    # <<override>> OnRenderFrame(e:FrameEventArgs) : void
+    # <<override>> OnUpdateFrame(e:FrameEventArgs) : void
+    # <<override>> OnResize(e:ResizeEventArgs) : void
+    # <<override>> OnUnload() : void
+    - AtualizarDesenhoNovo(estadoTeclado:KeyboardState, sruPonto:Ponto4D) : void
+    - AtualizarEdicao(estadoTeclado:KeyboardState, sruPonto:Ponto4D, dt:double) : void
+    - MouseSRU() : Ponto4D
+    - TeclaRepetir(tecla:Keys, dt:double) : bool
+    - AtualizarMarcador(sruPonto:Ponto4D) : void
+    - AtualizarTitulo() : void
+    - {static} Ajuda() : void
+    - Gizmo_Sru3D() : void
+}
+GameWindow <|-- Mundo
+Mundo o--> "mundo (raiz do grafo)" Objeto
+Mundo o--> "objetoSelecionado" Objeto
+Mundo o--> "objetoNovo" Poligono
+Mundo o--> "marcadorVertice" Ponto
+Mundo --> "matrizGrafo" Transformacao4D
+Mundo ..> Grafocena
+Mundo ..> Utilitario
+@enduml

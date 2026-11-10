@@ -1,0 +1,38 @@
+@startuml Objeto
+class Objeto <<CG_Biblioteca>> {
+    # paiRef : Objeto
+    # pontosLista : List<Ponto4D>
+    - objetosLista : List<Objeto>
+    - matriz : Transformacao4D
+    - matrizGlobal : Transformacao4D
+    + Rotulo : char <<get>>
+    + PrimitivaTipo : PrimitiveType <<get>> <<set>>
+    + PrimitivaTamanho : float <<get>> <<set>>
+    + ShaderObjeto : Shader <<set>>
+    + PontosListaTamanho : int <<get>>
+    + Objeto(_paiRef:Objeto, _rotulo:char, objetoFilho:Objeto)
+    + Bbox() : BBox
+    + ObjetoRemover() : void
+    + ObjetoAtualizar() : void
+    + ObjetoMatrizGlobal() : Transformacao4D
+    + Desenhar(matrizGrafo:Transformacao4D, objetoSelecionado:Objeto) : void
+    + PontosId(id:int) : Ponto4D
+    + PontosAdicionar(pto:Ponto4D) : void
+    + PontosAlterar(pto:Ponto4D, posicao:int) : void
+    + MatrizGlobalInversa(mousePto:Ponto4D) : Ponto4D
+    + PontoMaisPerto(mousePto:Ponto4D, remover:bool) : int
+    + GrafocenaAtualizar(lista:Dictionary<char, Objeto>) : Dictionary<char, Objeto>
+    + GrafocenaImprimir(idt:string) : void
+    + MatrizTranslacaoXYZ(tx:double, ty:double, tz:double) : void
+    + MatrizEscalaXYZ(Sx:double, Sy:double, Sz:double) : void
+    + MatrizRotacao(angulo:double) : void
+    + MatrizAtribuirIdentidade() : void
+    + MatrizImprimir() : void
+    + OnUnload() : void
+}
+Objeto o--> "paiRef" Objeto
+Objeto *--> "objetosLista *" Objeto
+Objeto *--> "pontosLista *" Ponto4D
+Objeto *--> "bBox" BBox
+Objeto *--> "matriz" Transformacao4D
+@enduml

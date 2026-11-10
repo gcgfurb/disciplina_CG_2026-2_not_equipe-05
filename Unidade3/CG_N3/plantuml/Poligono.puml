@@ -1,0 +1,29 @@
+@startuml Poligono
+class Poligono {
+    + CorNome : string <<get>>
+    + Aberto : bool <<get>>
+    + PaiRotulo : char <<get>>
+    + Poligono(_paiRef:Objeto, _rotulo:char, pontosPoligono:List<Ponto4D>)
+    + {static} Iniciar(pai:Objeto, rotulo:char, sru:Ponto4D) : Poligono
+    + RastroMover(sru:Ponto4D) : void
+    + RastroFixar(sru:Ponto4D) : void
+    + Finalizar() : bool
+    + VerticeMover(sru:Ponto4D) : void
+    + VerticeRemover(sru:Ponto4D) : bool
+    + VerticeMaisProximoSRU(sru:Ponto4D) : Ponto4D
+    + AlternarAbertoFechado() : void
+    + DefinirCor(shader:Shader, nome:string) : void
+    + AtualizarBBox() : void
+    + Selecionar(sru:Ponto4D) : bool
+    + TranslacaoSRU(dx:double, dy:double) : void
+    + EscalaBBox(fator:double) : void
+    + RotacaoBBox(graus:double) : void
+    - CentroBBoxNoPai() : Ponto4D
+    - InversaPai() : Transformacao4D
+    - Local(sru:Ponto4D) : Ponto4D
+    - Atualizar() : void
+    + <<override>> ToString() : string
+}
+Objeto <|-- Poligono
+Poligono ..> Matematica : Scan Line
+@enduml
