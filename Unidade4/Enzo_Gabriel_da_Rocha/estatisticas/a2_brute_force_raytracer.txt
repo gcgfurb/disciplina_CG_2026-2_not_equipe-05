@@ -1,0 +1,9 @@
+rays: 1265879
+primitive_tests: 5063516
+bvh_nodes_visited: 0
+tlas_depth: 0
+blas_depth: 0
+bvh_build_time: 0ns
+./examples/renders/a2_brute_force_raytracer_color.png
+./examples/renders/a2_brute_force_raytracer_ray_count.png
+./examples/renders/a2_brute_force_raytracer_bvh_heatmap.png
