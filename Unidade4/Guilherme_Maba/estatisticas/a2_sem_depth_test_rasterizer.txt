@@ -1,0 +1,7 @@
+primitive_tests: 885260
+backfaces_culled: 574
+polygons_clipped: 10
+./examples/renders/a2_sem_depth_test_rasterizer_color.png
+./examples/renders/a2_sem_depth_test_rasterizer_depth.png
+./examples/renders/a2_sem_depth_test_rasterizer_normal.png
+./examples/renders/a2_sem_depth_test_rasterizer_uv.png

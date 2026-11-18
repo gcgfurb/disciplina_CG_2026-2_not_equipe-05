@@ -1,0 +1,9 @@
+rays: 1037961
+primitive_tests: 2018102
+bvh_nodes_visited: 2728158
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 15.9µs
+./examples/renders/a2_bvh_median_raytracer_color.png
+./examples/renders/a2_bvh_median_raytracer_ray_count.png
+./examples/renders/a2_bvh_median_raytracer_bvh_heatmap.png

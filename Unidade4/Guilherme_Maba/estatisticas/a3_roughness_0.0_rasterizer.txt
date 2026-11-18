@@ -1,0 +1,7 @@
+primitive_tests: 885260
+backfaces_culled: 574
+polygons_clipped: 10
+./examples/renders/a3_roughness_0.0_rasterizer_color.png
+./examples/renders/a3_roughness_0.0_rasterizer_depth.png
+./examples/renders/a3_roughness_0.0_rasterizer_normal.png
+./examples/renders/a3_roughness_0.0_rasterizer_uv.png

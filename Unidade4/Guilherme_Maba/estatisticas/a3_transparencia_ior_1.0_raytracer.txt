@@ -1,0 +1,9 @@
+rays: 1372716
+primitive_tests: 825052
+bvh_nodes_visited: 5787053
+tlas_depth: 4
+blas_depth: 0
+bvh_build_time: 20.7µs
+./examples/renders/a3_transparencia_ior_1.0_raytracer_color.png
+./examples/renders/a3_transparencia_ior_1.0_raytracer_ray_count.png
+./examples/renders/a3_transparencia_ior_1.0_raytracer_bvh_heatmap.png
