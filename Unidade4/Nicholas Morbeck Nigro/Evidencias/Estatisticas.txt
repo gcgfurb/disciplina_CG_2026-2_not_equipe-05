@@ -1,0 +1,115 @@
+[01_Cena | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[01_Cena | raytracer]
+rays: 913085
+primitive_tests: 545492
+bvh_nodes_visited: 1540776
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 9.635µs
+
+[02_Backface_Cull_Off | rasterizer]
+primitive_tests: 1398879
+backfaces_culled: 0
+polygons_clipped: 0
+
+[02_Depth_Test_Off | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[02_brute_force | raytracer]
+rays: 913085
+primitive_tests: 2739255
+bvh_nodes_visited: 0
+tlas_depth: 0
+blas_depth: 0
+bvh_build_time: 0ns
+
+[02_bvh_median | raytracer]
+rays: 913085
+primitive_tests: 1075160
+bvh_nodes_visited: 1540776
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 7.531µs
+
+[02_bvh_sah | raytracer]
+rays: 913085
+primitive_tests: 545492
+bvh_nodes_visited: 1540776
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 7.061µs
+
+[03_Albedo_Map | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_Emissive | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_Refracao_1_0 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_Refracao_1_0 | raytracer]
+rays: 1267021
+primitive_tests: 1257781
+bvh_nodes_visited: 2602032
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 7.11µs
+
+[03_Refracao_1_5 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_Refracao_1_5 | raytracer]
+rays: 1274636
+primitive_tests: 1262115
+bvh_nodes_visited: 2624724
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 7.721µs
+
+[03_Refracao_2_4 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_Refracao_2_4 | raytracer]
+rays: 1272336
+primitive_tests: 1271433
+bvh_nodes_visited: 2618175
+tlas_depth: 2
+blas_depth: 0
+bvh_build_time: 7.511µs
+
+[03_metallic_0 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_metallic_1 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_roughness_0 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
+
+[03_roughness_1 | rasterizer]
+primitive_tests: 822829
+backfaces_culled: 546
+polygons_clipped: 0
