@@ -1,12 +1,13 @@
 # Computação Gráfica — Atividade 2 completa
 
-> **Atividade 3 (Editor Vetorial 2D):** veja [`Unidade3/README.md`](Unidade3/README.md).
+> **Atividade 3 (Editor Vetorial 2D):** veja [`Unidade3/README.md`](Unidade3/README.md).  
+> **Atividade 4 (Conceitos Básicos 3D — cubos, textura, órbita, câmera e iluminação):** veja [`Unidade4/README.md`](Unidade4/README.md).
 
 **Alunos:** Enzo Gabriel da Rocha, Guilherme Maba, Nicholas Nigro, João Arthur  
 **Disciplina:** Computação Gráfica — FURB, 2026/2, noturno  
 **Professor:** Dalton Solano dos Reis
 
-Implementação dos cinco exercícios de `Unidade2/Atividade2`, em cinco projetos independentes. A base é o projeto `CG_N2_Exemplo` do repositório da disciplina. A pasta `CG_Biblioteca` contém os arquivos C# e o projeto originais usados como dependência. A diretiva `CG_Privado` permanece desabilitada.
+Implementação dos cinco exercícios de `Unidade2/Atividade2`, em cinco projetos independentes. A base é o projeto `CG_N2_Exemplo` do repositório da disciplina. A pasta `CG_Biblioteca` contém os arquivos C# e o projeto originais usados como dependência (na Unidade 4 houve um único ajuste retrocompatível em `Objeto.cs`, descrito em [`Unidade4/README.md`](Unidade4/README.md#decisões-de-implementação)). A diretiva `CG_Privado` permanece desabilitada.
 
 Enunciado: https://github.com/dalton-reis/disciplina_CG_2026-2_not/blob/main/Unidade2/Atividade2/README.md  
 Versão consultada: commit `ce2d4a3241a6e450a439f927b3280d4f117ae395`.

@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <!-- Exe (e não WinExe) para manter o console com a ajuda e as mensagens de depuração. -->
+    <OutputType>Exe</OutputType>
+    <RootNamespace>gcgcg</RootNamespace>
+    <AssemblyName>CG_N4</AssemblyName>
+    <TargetFramework>net10.0</TargetFramework>
+    <!-- CG_Privado (código do professor) permanece desabilitado. -->
+    <DefineConstants>CG_OpenGL;CG_Gizmo;CG_DEBUG;CG_BBox</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Update="Shaders/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <None Update="Imagens/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+    <PackageReference Include="OpenTK" Version="4.9.4" />
+    <PackageReference Include="StbImageSharp" Version="2.30.15" />
+    <ProjectReference Include="../../CG_Biblioteca/CG_Biblioteca.csproj" />
+  </ItemGroup>
+</Project>

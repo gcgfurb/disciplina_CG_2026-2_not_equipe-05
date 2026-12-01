@@ -165,18 +165,9 @@ namespace CG_Biblioteca
       if (paiRef != null)
       {
         // ## 14. Grafo de cena: transformação
-        // Considere a transformação global ao transformar (translação/escala/rotação) um polígono “pai”.  
+        // Considere a transformação global ao transformar (translação/escala/rotação) um polígono “pai”.
         matrizGrafo = matrizGrafo.MultiplicarMatriz(matriz);
-        Matrix4 matrizOpenTk = matrizGrafo.ObterDadosOpenTK();
-        _shaderObjeto.SetMatrix4("transform", matrizOpenTk);
-        if (camera != null)
-        {
-          _shaderObjeto.SetMatrix4("model", matrizOpenTk);
-          _shaderObjeto.SetMatrix4("view", camera.GetViewMatrix());
-          _shaderObjeto.SetMatrix4("projection", camera.GetProjectionMatrix());
-        }
-        _shaderObjeto.Use();
-        GL.DrawArrays(primitivaTipo, 0, pontosLista.Count);
+        DesenharGeometria(matrizGrafo.ObterDadosOpenTK(), camera);
         if (objetoSelecionado == this)
         {
           matrizGlobal = ObjetoMatrizGlobal();
@@ -192,6 +183,26 @@ namespace CG_Biblioteca
       {
         objetosLista[i].DesenharInterno(matrizGrafo, camera, objetoSelecionado);
       }
+#endif
+    }
+
+    /// Unidade 4: desenha a geometria deste objeto com a matriz global já acumulada pelo grafo de cena.
+    /// O comportamento padrão é exatamente o das Unidades 2 e 3 (VBO só com posição, um shader de cor).
+    /// Subclasses que precisam de outros atributos de vértice (normal, coordenada de textura) e de
+    /// uniforms extras, como o Cubo com textura e iluminação, sobrescrevem este método.
+    protected virtual void DesenharGeometria(Matrix4 matrizModelo, Camera camera)
+    {
+#if CG_OpenGL
+      GL.BindVertexArray(_vertexArrayObject);
+      _shaderObjeto.SetMatrix4("transform", matrizModelo);
+      if (camera != null)
+      {
+        _shaderObjeto.SetMatrix4("model", matrizModelo);
+        _shaderObjeto.SetMatrix4("view", camera.GetViewMatrix());
+        _shaderObjeto.SetMatrix4("projection", camera.GetProjectionMatrix());
+      }
+      _shaderObjeto.Use();
+      GL.DrawArrays(primitivaTipo, 0, pontosLista.Count);
 #endif
     }
 
